@@ -58,7 +58,7 @@ def main():
             for sht in shots:
                 if ast.collides_with(sht):
                     log_event("asteroid_shot")
-                    ast.kill()
+                    ast.split()
                     sht.kill()  
 
         for thing in drawable:
